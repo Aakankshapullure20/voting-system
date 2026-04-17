@@ -1,0 +1,17 @@
+[
+    {
+        "id": "045",
+        "password": "5994471abb01112afcc18159f6cc74b4f511b99806da59b3caf5a9c173cacfc5",
+        "has_voted": true
+    },
+    {
+        "id": "117",
+        "password": "8bb0cf6eb9b17d0f7d22b456f121257dc1254e1f01665370476383ea776df414",
+        "has_voted": false
+    },
+    {
+        "id": "999",
+        "password": "db0f79b752471b88860d1d9231600c5768feaaba1b50e1c812a8cf994ce68360",
+        "has_voted": true
+    }
+]

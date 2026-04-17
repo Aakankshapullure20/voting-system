@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "sai",
+        "party": "sy",
+        "votes": 1
+    },
+    {
+        "id": 2,
+        "name": "aakanksha",
+        "party": "ap",
+        "votes": 1
+    },
+    {
+        "id": 3,
+        "name": "akshaya",
+        "party": "ak",
+        "votes": 0
+    },
+    {
+        "id": 4,
+        "name": "sreeja",
+        "party": "ys",
+        "votes": 0
+    }
+]
